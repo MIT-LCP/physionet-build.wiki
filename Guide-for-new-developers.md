@@ -2,7 +2,7 @@
 
 ## MacOS
 
-Sulaiman, add your content here! Install liquidprompt. Install git. Install Python. Clone the repo. Create a new virtual environment. Activate the virtual environment. Install dependencies in requirements.txt. Resolve any installation errors (see troubleshooting section).
+Sulaiman, add your content here! Install liquidprompt. Install git. Install Python. Install VSCode. Clone the repo. Create a new virtual environment. Activate the virtual environment. Install dependencies in requirements.txt. Resolve any installation errors (see troubleshooting section).
 
 ## Windows
 
