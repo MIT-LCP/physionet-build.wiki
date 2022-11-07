@@ -1,4 +1,4 @@
-# Getting started
+# Setting up your system for the first time
 
 ## MacOS
 
