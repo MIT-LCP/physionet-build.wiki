@@ -2,12 +2,16 @@
 
 ## MacOS
 
-Sulaiman, add your content here!
+Sulaiman, add your content here! Install liquidprompt. Install git. Install Python. Clone the repo. Create a new virtual environment. Activate the virtual environment. Install dependencies in requirements.txt. Resolve any installation errors (see troubleshooting section).
 
 ## Windows
 
 Sulaiman, add your content here!
 
-## Troubleshooting
+# Working on a new feature
 
-Sulaiman, add your content here!
+Sulaiman, add your content here! Activate your environment. Pull down the latest changes to dev. Create a new branch. Make your changes. Add and commit the changes. Push the changes to GitHub. Make a pull request. Tips for making a good pull request.
+
+# Troubleshooting
+
+Sulaiman, add your content here! This section can be a list of errors and how to fix them.
