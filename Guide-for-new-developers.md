@@ -1,4 +1,10 @@
-# Getting started with development
+# Getting started
+
+## MacOS
+
+Sulaiman, add your content here!
+
+## Windows
 
 Sulaiman, add your content here!
 
