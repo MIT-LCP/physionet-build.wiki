@@ -15,3 +15,8 @@ Sulaiman, add your content here! Activate your environment. Pull down the latest
 # Troubleshooting
 
 Sulaiman, add your content here! This section can be a list of errors and how to fix them.
+
+## *** error linking uWSGI *** on M1 mac
+update requirements to use uWSGI==2.0.21, psycopg2==2.9.5 (run hashin if needed)
+*** error linking uWSGI ***
+LDFLAGS=-L/opt/homebrew/Cellar/gettext/0.21/lib pip install --no-cache-dir uWSGI==2.0.21
