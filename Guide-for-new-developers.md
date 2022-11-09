@@ -16,7 +16,7 @@ Sulaiman, add your content here! Activate your environment. Pull down the latest
 
 Sulaiman, add your content here! This section can be a list of errors and how to fix them.
 
-## *** error linking uWSGI *** on M1 mac
+## `*** error linking uWSGI ***` on M1 mac
 
 First I updated requirements to use uWSGI==2.0.21, psycopg2==2.9.5 and ran `hashin`.  I still got: `*** error linking uWSGI ***`  . Run this to fix it:
 
