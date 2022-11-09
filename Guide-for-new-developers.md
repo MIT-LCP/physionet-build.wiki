@@ -18,7 +18,6 @@ Sulaiman, add your content here! This section can be a list of errors and how to
 
 ## *** error linking uWSGI *** on M1 mac
 
-update requirements to use uWSGI==2.0.21, psycopg2==2.9.5 (run hashin if needed)
-
+First I updated requirements to use uWSGI==2.0.21, psycopg2==2.9.5 and ran `hashin`. I still got:
 *** error linking uWSGI ***
 `LDFLAGS=-L/opt/homebrew/Cellar/gettext/0.21/lib pip install --no-cache-dir uWSGI==2.0.21`
