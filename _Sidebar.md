@@ -35,7 +35,10 @@
 - [User Management](User-Management)
 - [Basic Server Commands](Basic-Server-Commands)
 - [Common tasks](Common-tasks)
+- [Send data to lynx, our file transfer server](lynx)
+- [Replacing a disk in a RAID array](replacing-a-disk)
 - [OpenVPN configuration](OpenVPN-configuration)
+- [Email aliases](Email-aliases)
 - [Web-servers and HaProxy](Web-servers-HaProxy)
 
 ## [Web management](Home#web-management)
