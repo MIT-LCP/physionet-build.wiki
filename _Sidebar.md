@@ -28,7 +28,6 @@
 - [Initial server config](Initial-server-config)
 - [Backups](Backups)
 - [Mail Archive](Mail-archive)
-- [Backups](Backups)
 - [Luks](Luks)
 - [Deploy a Hugo website on webserver](Deploy-a-Hugo-website-on-webserver)
 - [AWS](AWS)
