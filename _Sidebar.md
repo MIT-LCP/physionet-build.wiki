@@ -1,0 +1,46 @@
+## [Home](Home)
+
+## [Useful info for new members](Home#useful-information-for-people-joining-the-lab)
+- [Google BigQuery](BigQuery-Intro)
+
+## [Installation & configuration](Home#installation-and-configuration-tutorials)
+- [IPA Installation and Configuration](IPA-Installation-and-Configuration)
+- [User add in IPA](User-add-in-IPA)
+- [IPA resolving LDAP conflicts](IPA-resolving-LDAP-conflicts)
+- [SSH tunnel](SSH-tunnel)
+- [Admin password LDAP](Admin-password-LDAP)
+- [Install Oracle + Python (Ubuntu)](Install-Oracle-Python-Ubuntu)
+- [Install Oracle + R (Ubuntu)](Install-Oracle-R-Ubuntu)
+- [Install SQLDeveloper (Ubuntu)](Install-SQLDeveloper-Ubuntu)
+- [Push mimic-website to live](Push-mimic-website)
+
+## [MIMIC](Home#mimic)
+- [MIMIC Wiki Page](MIMIC-Page)
+
+## [Software fixes](Home#software-fixes)
+- [Querybuilder fix](Querybuilder-fix)
+- [FAQ](FAQ)
+
+## [Servers](Home#servers)
+- [Holyoke Cluster (Basic)](Holyoke-Computing-Cluster-Basic)
+- [Holyoke Cluster](Holyoke-Computing-Cluster)
+- [LCP Servers](LCP-Servers)
+- [Initial server config](Initial-server-config)
+- [Backups](Backups)
+- [AWS](AWS)
+- [Google Cloud](Google-Cloud)
+- [User Management](User-Management)
+- [Basic Server Commands](Basic-Server-Commands)
+- [Common tasks](Common-tasks)
+- [OpenVPN configuration](OpenVPN-configuration)
+- [Web-servers and HaProxy](Web-servers-HaProxy)
+
+## [Web management](Home#web-management)
+- [Create .mit.edu website](Create-mit-domain-website)
+- [MIMIC website](MIMIC-website)
+- [LCP group website](LCP-group-website)
+- [GitLab (PHI)](GitLab-PHI)
+
+## [Research projects](Research-projects)
+
+## [LCP Infrastructure](LCP-Infrastructure)
