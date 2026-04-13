@@ -14,9 +14,6 @@
 - [Install SQLDeveloper (Ubuntu)](Install-SQLDeveloper-Ubuntu)
 - [Push mimic-website to live](Push-mimic-website)
 
-## [MIMIC](Home#mimic)
-- [MIMIC Wiki](https://wiki-lcp.mit.edu/index.php/MIMIC_Page)
-
 ## [Software fixes](Home#software-fixes)
 - [Querybuilder fix](Querybuilder-fix)
 - [FAQ](FAQ)
@@ -52,3 +49,6 @@
 
 ## [LCP Infrastructure](LCP-Infrastructure)
 - [Infrastructure](Infrastructure)
+
+## [MIMIC](Home#mimic)
+- [MIMIC Wiki](https://wiki-lcp.mit.edu/index.php/MIMIC_Page)
