@@ -45,6 +45,7 @@
 - [Create .mit.edu website](Create-mit-domain-website)
 - [MIMIC website](MIMIC-website)
 - [LCP group website](LCP-group-website)
+- [LCP talks](LCP-talks)
 - [GitLab (PHI)](GitLab-PHI)
 
 ## [Research projects](Research-projects)
