@@ -21,5 +21,5 @@ All speakers gave permission to record and share their talk prior to presenting.
 
 | Date | Talk | Slides | Presenter | Additional Presenter |
 |---|---|---|---|---|
-| Dec 15, 2020 | [[Interactive Patient Data Visualization and Annotation and the Swiss ICU data-set (HiRID)](https://www.youtube.com/watch?v=placeholder)](https://www.youtube.com/watch?v=placeholder) | — | Professor Gunnar Ratsch | Professor Martin Faltys |
+| Dec 15, 2020 | [[Interactive Patient Data Visualization and Annotation and the Swiss ICU data-set (HiRID)](http://youtube.com/watch?v=ZAtLgcc9Uuw) | — | Professor Gunnar Ratsch | Professor Martin Faltys |
 | Dec 8, 2020 | MIMIC-IV Waveform Collection | Slides coming soon | Benjamin Moody | — |
