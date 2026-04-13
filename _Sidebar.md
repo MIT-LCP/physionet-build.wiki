@@ -45,7 +45,7 @@
 - [GitLab (PHI)](GitLab-PHI)
 
 ## [Research projects](Research-projects)
-- Research projects are listed [on the research projects page](https://wiki-lcp.mit.edu/index.php/research-projects)
+- [Research projects page](https://wiki-lcp.mit.edu/index.php/research-projects)
 
 ## [LCP Infrastructure](LCP-Infrastructure)
 - [Infrastructure](Infrastructure)
