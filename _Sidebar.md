@@ -43,7 +43,7 @@
 
 ## [Web management](Home#web-management)
 - [Create .mit.edu website](Create-mit-domain-website)
-- [MIMIC website](MIMIC-website)
+- [MIMIC website](https://wiki-lcp.mit.edu/index.php/MIMIC_Page)
 - [LCP talks](LCP-talks)
 - [GitLab (PHI)](GitLab-PHI)
 
