@@ -15,7 +15,7 @@
 - [Push mimic-website to live](Push-mimic-website)
 
 ## [MIMIC](Home#mimic)
-- [MIMIC Wiki Page](MIMIC-Page)
+- [MIMIC Wiki page available: here](https://wiki-lcp.mit.edu/index.php/MIMIC_Page)
 
 ## [Software fixes](Home#software-fixes)
 - [Querybuilder fix](Querybuilder-fix)
